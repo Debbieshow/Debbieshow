@@ -1,6 +1,6 @@
 # Hi there, I'm Deborah Adekanye 👋
 
-*I am a Cybersecurity Analyst dedicated to safeguarding organizational assets through proactive monitoring and rapid incident response. I specialize in transforming complex technical telemetry into actionable security intelligence, promoting a culture of digital safety and operational reliability for all stakeholders.*
+I am a Cybersecurity Analyst dedicated to safeguarding organizational assets through proactive monitoring and rapid incident response. I specialize in transforming complex technical telemetry into actionable security intelligence, promoting a culture of digital safety and operational reliability for all stakeholders.
 
 ---
 
